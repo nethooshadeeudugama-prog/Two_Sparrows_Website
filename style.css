@@ -1,0 +1,360 @@
+/* --------------------
+   CodeStitch Base Styles
+-------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1a1a1a;
+}
+
+/* Containers */
+.cs-container {
+    max-width: 1280px;
+    margin: auto;
+    padding: 0 16px;
+}
+
+/* Navigation */
+#cs-navigation {
+    background: #f6f1ea;
+    padding: 16px 0;
+}
+
+.cs-logo img {
+    width: 280px;
+    height: auto;
+}
+
+.cs-ul {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+.cs-li-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.cs-nav-button {
+    padding: 10px 20px;
+    background: #8b6f4e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Hero Section */
+#hero-1785 {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: #f6f1ea;
+}
+
+#hero-1785 .cs-content {
+    max-width: 600px;
+}
+
+.cs-topper {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+.cs-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin: 16px 0;
+}
+
+.cs-text {
+    margin-bottom: 24px;
+}
+
+.cs-button-solid {
+    background: #8b6f4e;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Hero Background */
+.cs-background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.cs-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.25;
+}
+
+#hero-1785 {
+    display: flex;
+    align-items: center;
+}
+
+#hero-1785 .cs-container {
+    display: flex;
+    align-items: center;
+    min-height: 90vh;
+}
+
+#cs-navigation .cs-container {
+    display: flex;
+    align-items: center;
+}
+
+.cs-nav {
+    margin-left: auto;
+}
+
+.cs-nav-button {
+    margin-left: 24px;
+}
+
+/* ================================
+   Services Layout Fix
+================================ */
+
+#services-296 .cs-card-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 48px;
+}
+
+#services-296 .cs-item {
+    list-style: none;
+}
+
+#services-296 .cs-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    #services-296 .cs-card-group {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================================
+   Services Visual Polish
+================================ */
+
+/* Remove link styling */
+#services-296 .cs-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Center services section content */
+#services-296 .cs-content {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 48px;
+}
+
+/* Align service cards properly */
+#services-296 .cs-item {
+    text-align: center;
+}
+
+/* Improve service titles */
+#services-296 .cs-h3 {
+    margin-top: 16px;
+    font-size: 20px;
+    color: #2a2a2a;
+}
+
+/* Improve paragraph spacing */
+#services-296 .cs-item-text {
+    margin-top: 8px;
+    font-size: 16px;
+    color: #555;
+}
+
+#services-296 .cs-content {
+    margin-bottom: 64px;
+}
+
+/* ================================
+   Force Services onto New Line
+================================ */
+
+#services-296 {
+    display: block;
+    clear: both;
+    margin-top: 160px;
+}
+
+#services-296 .cs-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#services-296 .cs-content {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+/* ================================
+   Force Services Below Hero
+================================ */
+
+/* End hero section properly */
+#hero-1785 {
+    padding-bottom: 180px;
+    position: relative;
+}
+
+/* Services starts clean on new line */
+#services-296 {
+    position: relative;
+    margin-top: 120px;
+}
+
+#trust {
+  padding: 100px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.trust-item h3 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.trust-item p {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+#cta {
+  background-color: #8c6b4f;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+#cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+#cta p {
+  font-family: 'Inter', sans-serif;
+  margin-bottom: 30px;
+}
+
+#cta .cs-button-solid {
+  background: #fff;
+  color: #8c6b4f;
+}
+
+/* Section spacing */
+section {
+  padding: 100px 0;
+}
+
+/* Light section (About Us) */
+.section-light {
+  background-color: #ffffff;
+}
+
+/* Services section contrast */
+#services-296 {
+  background-color: #faf7f3;
+}
+
+/* Optional divider look */
+.section-light {
+  border-bottom: 1px solid #eee;
+}
+
+/* Footer */
+.cs-footer {
+  background: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Hero Background Image */
+#hero-1785 {
+  background-image: url("../images/salon.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh; /* full screen height */
+  position: relative;
+}
+
+/* Optional: soft overlay so text is readable */
+#hero-1785::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3); /* dark overlay */
+}
+
+#hero-1785 .cs-container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero text color */
+#hero-1785 .cs-topper,
+#hero-1785 .cs-title,
+#hero-1785 .cs-text {
+  color: #ffffff;
+}
+
+/* =========================
+   About Us Section
+========================= */
+
+#about-us {
+  background-color: #8b6a4f; /* warm brown */
+  padding: 100px 0;
+}
+
+#about-us .cs-topper,
+#about-us .cs-title,
+#about-us .cs-text {
+  color: #ffffff; /* white text */
+}
+
+#about-us .cs-text {
+  max-width: 700px;
+}
